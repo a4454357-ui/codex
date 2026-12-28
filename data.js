@@ -1,4 +1,5 @@
 window.LIBRARY_DATA = {
+  
   "rooms": [
     {
       "name": "銀白龍娘",
